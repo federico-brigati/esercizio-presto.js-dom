@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Presto</title>
+  <link rel="stylesheet" href="presto.css">
+</head>
+<body>
+
+  <header>
+    <h1>⚡ Presto</h1>
+    <input type="text" id="searchBar" placeholder="Cerca un annuncio...">
+  </header>
+
+  <section id="filtri">
+    <select id="filtroCategoria">
+      <option value="">Tutte le categorie</option>
+    </select>
+
+    <div id="filtroTipo">
+      <button class="btn-tipo attivo" data-tipo="">Tutti</button>
+      <button class="btn-tipo" data-tipo="sell">Vendo</button>
+      <button class="btn-tipo" data-tipo="search">Cerco</button>
+    </div>
+  </section>
+
+  <p id="contatore"></p>
+
+  <div id="griglia-annunci"></div>
+
+  <script src="presto.js"></script>
+</body>
+</html>
